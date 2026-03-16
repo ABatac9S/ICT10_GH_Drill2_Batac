@@ -1,0 +1,9 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #1a1d4e, #2d0f4a);
+    margin: 0;
+    color: #f6f6f6;
+    text-align: center;
+    padding-bottom: 50px;
+    align-items: center;
+}
